@@ -1,0 +1,26 @@
+{
+  "name": "vibe-commerce-monorepo",
+  "version": "1.0.0",
+  "description": "Full Stack E-Commerce Shopping Cart - Nexora Internship Assignment",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "test-api": "cd backend && npm test"
+  },
+  "keywords": [
+    "ecommerce",
+    "shopping-cart",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/nexora-assignment.git"
+  }
+}
